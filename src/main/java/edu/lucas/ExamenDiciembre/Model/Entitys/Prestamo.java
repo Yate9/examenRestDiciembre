@@ -2,8 +2,6 @@ package edu.lucas.ExamenDiciembre.Model.Entitys;
 
 import java.time.LocalDate;
 
-import org.hibernate.annotations.ManyToAny;
-
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

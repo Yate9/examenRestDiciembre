@@ -19,7 +19,7 @@ public class Libro {
     @Column()
     private String titulo;
 
-    @OneToMany()
+    @OneToMany(mappedBy = "libro")
     private List<Prestamo> prestamos;
 
 }
